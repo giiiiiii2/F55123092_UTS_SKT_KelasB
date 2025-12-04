@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+package luas;
+
+service LuasService {
+    rpc HitungPersegi (PersegiRequest) returns (LuasResponse);
+    rpc HitungPersegiPanjang (PersegiPanjangRequest) returns (LuasResponse);
+    rpc HitungSegitiga (SegitigaRequest) returns (LuasResponse);
+    rpc HitungLingkaran (LingkaranRequest) returns (LuasResponse);
+}
+
+message PersegiRequest {
+    int32 a = 1;
+    int32 b = 2;
+}
+
+message PersegiPanjangRequest {
+    int32 result = 1;
+}
+
+message SegitigaRequest {
+   int32 a = 1;
+    int32 b = 2;
+}
+
+message LingkaranRequest {
+    int32 result = 1;
+}
+
+message LuasResponse {
+    int32 number = 1;
+}
